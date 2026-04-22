@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Statistics</title>
+</head>
+<body>
+
+<h2>Patient Statistics</h2>
+
+<table border="1">
+<tr>
+    <th>Gender</th>
+    <th>Count</th>
+</tr>
+
+{% for s in stats %}
+<tr>
+    <td>{{ s[0] }}</td>
+    <td>{{ s[1] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
